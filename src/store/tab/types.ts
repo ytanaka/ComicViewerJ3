@@ -5,7 +5,8 @@ import { TabId, TabInfo } from '@/lib/bindings-wrapper';
 import { TabStore } from './store';
 import { THUMBNAIL_SIZE_DEFAULT } from '../ui-store';
 
-export const MAX_HIST = 10;
+// ディレクトリ移動時に履歴を覚えておく数の制限 (タブごと)
+export const MAX_HIST = 30;
 
 export interface AllTabs {
   currentTabIndex: number; // tabs = [] の場合は 0
